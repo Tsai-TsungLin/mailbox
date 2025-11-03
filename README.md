@@ -1,11 +1,11 @@
-# YOTA
+# micro-services
 
 ## 初始化專案
 
 clone 專案
 
 ```shell
-git clone git@git.elitepro.ltd:yota/backend.git
+git clone git@git.elitepro.ltd:micro-services/template.git
 ```
 
 安裝項目依賴
