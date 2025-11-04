@@ -1,5 +1,7 @@
 # micro-services
 
+[commit規範](commit.md)
+
 ## 初始化專案
 
 clone 專案
