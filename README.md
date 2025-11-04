@@ -90,7 +90,9 @@ go run main.go database migrate --default
     4. 所有 Model 都必須實現 `schema.Tabler` 接口, 以及需有 id、created_at、updated_at、deleted_at 字段
     5. 若字段類型為浮點數, 類型必須使用 `decimal.Decimal`/`decimal.NullDecimal`, 且標籤必須定義 type 為 `numeric(20,8)`
        #實際參數依需求修改
-    6. 若字段類行為 uuid.UUID 需要於 tag 中標記 `type:uuid`
+    6. 若字段類型為 uuid.UUID 需要於 tag 中標記 `type:uuid`
+    7. 若 uuid 有索引需使用 uuidV7 並在 BeforeCreate Hook 中初始化
+    8. 若資料可能被`單獨`作為搜尋條件, 需要配置索引及size
 
 ### 註解範本
 
