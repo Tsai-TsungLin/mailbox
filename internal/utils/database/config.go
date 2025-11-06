@@ -3,13 +3,14 @@ package database
 import "fmt"
 
 type Config struct {
-	Host     string `mapstructure:"host"`
-	Port     int    `mapstructure:"port"`
-	User     string `mapstructure:"user"`
-	Password string `mapstructure:"password"`
-	Name     string `mapstructure:"name"`
-	SSLMode  string `mapstructure:"ssl_mode"`
-	DSN      string `mapstructure:"dsn"`
+	Host        string `mapstructure:"host"`
+	Port        int    `mapstructure:"port"`
+	User        string `mapstructure:"user"`
+	Password    string `mapstructure:"password"`
+	Name        string `mapstructure:"name"`
+	SSLMode     string `mapstructure:"ssl_mode"`
+	TablePrefix string `mapstructure:"table_prefix"`
+	DSN         string `mapstructure:"dsn"`
 }
 
 func (c Config) toDSN() string {
