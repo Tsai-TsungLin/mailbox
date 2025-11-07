@@ -3,7 +3,7 @@ package types_test
 import (
 	"testing"
 
-	"git.elitepro.ltd/micro-services/template/internal/utils/types"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/types"
 )
 
 func TestHasOnePermission(t *testing.T) {

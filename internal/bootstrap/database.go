@@ -4,10 +4,10 @@ import (
 	"context"
 	"time"
 
-	"git.elitepro.ltd/micro-services/template/internal/config"
-	"git.elitepro.ltd/micro-services/template/internal/model"
-	"git.elitepro.ltd/micro-services/template/internal/utils/database"
-	"git.elitepro.ltd/micro-services/template/internal/utils/logger"
+	"git.elitepro.ltd/micro-services/mailbox/internal/config"
+	"git.elitepro.ltd/micro-services/mailbox/internal/model"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/database"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/logger"
 	"gorm.io/gorm"
 	gormLogger "gorm.io/gorm/logger"
 )

@@ -3,7 +3,7 @@ package cmd
 import (
 	"log"
 
-	"git.elitepro.ltd/micro-services/template/internal/bootstrap"
+	"git.elitepro.ltd/micro-services/mailbox/internal/bootstrap"
 	"github.com/spf13/cobra"
 )
 

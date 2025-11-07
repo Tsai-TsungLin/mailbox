@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"strings"
 
-	"git.elitepro.ltd/micro-services/template/internal/config"
-	"git.elitepro.ltd/micro-services/template/internal/flags"
+	"git.elitepro.ltd/micro-services/mailbox/internal/config"
+	"git.elitepro.ltd/micro-services/mailbox/internal/flags"
 	"github.com/joho/godotenv"
 	"github.com/spf13/viper"
 )

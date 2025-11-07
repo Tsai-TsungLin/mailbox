@@ -3,7 +3,7 @@ package validator_test
 import (
 	"testing"
 
-	"git.elitepro.ltd/micro-services/template/internal/utils/validator"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/validator"
 	"github.com/duke-git/lancet/v2/pointer"
 )
 

@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"git.elitepro.ltd/micro-services/template/internal/utils/logger"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/logger"
 )
 
 func TestLogger(t *testing.T) {

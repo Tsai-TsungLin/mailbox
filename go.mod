@@ -1,13 +1,14 @@
-module git.elitepro.ltd/micro-services/template
+module git.elitepro.ltd/micro-services/mailbox
 
 go 1.25.3
 
 require (
 	connectrpc.com/connect v1.19.1
 	connectrpc.com/validate v0.6.0
-	git.elitepro.ltd/micro-services/template-proto v0.0.0
+	git.elitepro.ltd/micro-services/mailbox-proto v0.0.0
 	github.com/duke-git/lancet/v2 v2.3.7
 	github.com/go-playground/validator/v10 v10.28.0
+	github.com/google/uuid v1.6.0
 	github.com/joho/godotenv v1.5.1
 	github.com/redis/go-redis/v9 v9.16.0
 	github.com/spf13/cobra v1.10.1
@@ -32,7 +33,6 @@ require (
 	github.com/go-playground/universal-translator v0.18.1 // indirect
 	github.com/go-viper/mapstructure/v2 v2.4.0 // indirect
 	github.com/google/cel-go v0.26.1 // indirect
-	github.com/google/uuid v1.6.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
@@ -60,4 +60,4 @@ require (
 	google.golang.org/protobuf v1.36.10 // indirect
 )
 
-replace git.elitepro.ltd/micro-services/template-proto => ../template-proto
+replace git.elitepro.ltd/micro-services/mailbox-proto => ../mailbox-proto

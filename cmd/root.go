@@ -5,8 +5,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"git.elitepro.ltd/micro-services/template/internal/bootstrap"
-	"git.elitepro.ltd/micro-services/template/internal/flags"
+	"git.elitepro.ltd/micro-services/mailbox/internal/bootstrap"
+	"git.elitepro.ltd/micro-services/mailbox/internal/flags"
 	"github.com/spf13/cobra"
 )
 

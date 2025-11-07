@@ -3,10 +3,10 @@ package bootstrap
 import (
 	"context"
 
-	"git.elitepro.ltd/micro-services/template/internal/utils/logger"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/logger"
 
-	"git.elitepro.ltd/micro-services/template/internal/config"
-	"git.elitepro.ltd/micro-services/template/internal/utils/redis"
+	"git.elitepro.ltd/micro-services/mailbox/internal/config"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/redis"
 )
 
 type redisLogger struct{}

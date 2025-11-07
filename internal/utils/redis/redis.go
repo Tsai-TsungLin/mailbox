@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"time"
 
-	"git.elitepro.ltd/micro-services/template/internal/utils"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils"
 
 	"github.com/redis/go-redis/v9"
 	"github.com/redis/go-redis/v9/maintnotifications"

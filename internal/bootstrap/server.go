@@ -7,10 +7,10 @@ import (
 	"connectrpc.com/connect"
 	"connectrpc.com/validate"
 
-	"git.elitepro.ltd/micro-services/template-proto/gen/template/v1/v1connect"
-	"git.elitepro.ltd/micro-services/template/internal/config"
-	"git.elitepro.ltd/micro-services/template/internal/service/v1template"
-	"git.elitepro.ltd/micro-services/template/internal/utils/server"
+	"git.elitepro.ltd/micro-services/mailbox-proto/gen/mailbox/v1/v1connect"
+	"git.elitepro.ltd/micro-services/mailbox/internal/config"
+	"git.elitepro.ltd/micro-services/mailbox/internal/service/v1mailbox"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/server"
 )
 
 var ser = server.New()
@@ -18,8 +18,8 @@ var ser = server.New()
 func serverStart() error {
 	cfg := config.GetConfig().Server
 	return ser.RunWithConfig(context.Background(), &cfg, func() (string, http.Handler) {
-		return v1connect.NewTemplateServiceHandler(
-			&v1template.Service{},
+		return v1connect.NewMailboxServiceHandler(
+			&v1mailbox.Service{},
 			connect.WithInterceptors(validate.NewInterceptor()),
 		)
 	})

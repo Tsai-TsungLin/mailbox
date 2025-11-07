@@ -1,4 +1,6 @@
-# micro-services
+# Mailbox Service
+
+站內信微服務
 
 [commit規範](commit.md)
 
@@ -7,7 +9,7 @@
 clone 專案
 
 ```shell
-git clone git@git.elitepro.ltd:micro-services/template.git
+git clone git@git.elitepro.ltd:micro-services/mailbox.git
 ```
 
 安裝項目依賴

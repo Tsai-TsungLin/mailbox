@@ -7,8 +7,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"git.elitepro.ltd/micro-services/template/internal/flags"
-	"git.elitepro.ltd/micro-services/template/internal/utils/logger"
+	"git.elitepro.ltd/micro-services/mailbox/internal/flags"
+	"git.elitepro.ltd/micro-services/mailbox/internal/utils/logger"
 )
 
 func Run() {
