@@ -63,7 +63,7 @@ func main() {
 	previewResp, err := client.PreviewRecipients(context.Background(), connect.NewRequest(&v1.PreviewRecipientsRequest{
 		RecipientType:   v1.RecipientType_RECIPIENT_TYPE_CONDITION,
 		RecipientConfig: `{"conditions":[]}`,
-		Limit:           10,
+		Limit:           func(i int32) *int32 { return &i }(10),
 	}))
 	if err != nil {
 		log.Printf("PreviewRecipients error: %v", err)
